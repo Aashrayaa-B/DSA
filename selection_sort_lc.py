@@ -24,7 +24,6 @@ class Solution:
             k += 1
 
         return mergedArray
-
     def mergeSort(self, nums, start, end):
         if start == end:
             return [nums[start]]
