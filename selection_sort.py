@@ -6,5 +6,4 @@ for i in range(n):
         if arr[j]<arr[min_index]:
             min_index=j
     arr[i],arr[min_index]=arr[min_index],arr[i]
-    
 print(arr)
